@@ -1,0 +1,17 @@
+{
+ "corpus": "ae/national/acts",
+ "path": "united-arab-emirates/national/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "UAE Legislation (uaelegislation.gov.ae), UAE Cabinet",
+ "name": "United Arab Emirates",
+ "code": "AE",
+ "language": "ar",
+ "coverage": "1 acts, 1 dated versions from 2023-03-29 to 2023-03-29; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2023-03-29",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: UAE Legislation (uaelegislation.gov.ae), UAE Cabinet.",
+ "in_force_trailer": "In-force"
+}
