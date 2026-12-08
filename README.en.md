@@ -11,7 +11,7 @@ The law of the United Arab Emirates as a git history: one file per article, one 
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the United Arab Emirates' national law, which global-law reads at `united-arab-emirates/national/acts/`.
 
-**What is in it now:** the Constitution (152 articles, one version); 30 federal laws, 54 federal decree-laws and 128 Cabinet decisions from the federal legislation portal, each as the portal last showed it (85 also with the portal's English text); and 109 regulations, standards and other instruments of the Central Bank's rulebook. The main codes and case law are not here yet. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; [`REPRODUCE.md`](REPRODUCE.md) says how the history was built.
+**What is in it now:** the Constitution (152 articles, one version); 30 federal laws, 54 federal decree-laws and 128 Cabinet decisions from the federal legislation portal, each as the portal last showed it (85 also with the portal's English text); and 109 regulations, standards and other instruments of the Central Bank's rulebook. Of the main codes, only the Civil Procedure Code (Federal Decree-Law No. 42 of 2022) is here, as issued; the Civil Transactions Law, the Crimes and Penalties Law and the Criminal Procedure Law are not here yet. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; [`REPRODUCE.md`](REPRODUCE.md) says how the history was built.
 
 The Constitution is in `الدستور/`, one file per article (`الدستور/art-030.md` is Article 30, on freedom of opinion and expression); a law is one file, `<folder>/<year>/<number>.md`.
 
